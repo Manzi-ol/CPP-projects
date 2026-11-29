@@ -1,0 +1,31 @@
+# Project: TTT_GAME
+# Makefile created by Embarcadero Dev-C++ 6.3
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = TTT_GAME_MAIN.o ttt.o
+LINKOBJ  = TTT_GAME_MAIN.o ttt.o
+LIBS     = -L"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/lib" -L"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/lib" -static-libgcc
+INCS     = -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include"
+CXXINCS  = -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include" -I"D:/FROM C/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include/c++"
+BIN      = TTT_GAME.exe
+CXXFLAGS = $(CXXINCS) -std=c++17
+CFLAGS   = $(INCS) -std=c++17
+DEL      = D:\FROM C\Embarcadero\Dev-Cpp\devcpp.exe INTERNAL_DEL
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${DEL} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+TTT_GAME_MAIN.o: TTT_GAME_MAIN.cpp
+	$(CPP) -c TTT_GAME_MAIN.cpp -o TTT_GAME_MAIN.o $(CXXFLAGS)
+
+ttt.o: ttt.cpp
+	$(CPP) -c ttt.cpp -o ttt.o $(CXXFLAGS)
