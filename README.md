@@ -167,7 +167,7 @@ GitHub: [@Manzi-ol](https://github.com/Manzi-ol)
 
 **Izihirwe Arcade**
 Computer Engineering student, UR-CST
-GitHub: [@...](https://github.com/....)
+GitHub: [@...](https://github.com/yvan2580)
 
 
 **Abijuru Yvan**
